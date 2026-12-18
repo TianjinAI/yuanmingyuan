@@ -1,0 +1,79 @@
+English · [简体中文](README.zh-CN.md)
+
+# Yuanmingyuan · 圓明園
+
+A macOS live wallpaper that follows the light, seasons and weather across Fuhai Lake and an imagined imperial study in Beijing’s Old Summer Palace.
+
+![Spring on Fuhai Lake, with the three islands of Pengdao Yaotai and the Western Hills](docs/screenshots/fuhai-spring.jpg)
+
+**Apple silicon · macOS 14 or later · about 160 MB installed**
+
+The island buildings draw on the Qianlong-era *Forty Views of the Old Summer Palace*. Take a seat by the window of the Imperial Study, inspired by Qing court interiors, and watch the same lake through the lattice.
+
+**Free for personal use.** See the [licence](LICENSE). A future update will add Apricot Blossom Spring Villa (杏花春館).
+
+| Summer rain | Autumn dusk |
+| --- | --- |
+| ![Ripples around the lotus beds](docs/screenshots/summer-rain.jpg) | ![Evening light on the islands](docs/screenshots/autumn-dusk.jpg) |
+| **Winter moon** | **Spring in the study** |
+| ![Moonlight over snow-covered roofs](docs/screenshots/winter-moon.jpg) | ![The study with its window seat and calligraphy](docs/screenshots/study-spring.jpg) |
+
+![Snow falling beyond the study window](docs/screenshots/study-snow.jpg)
+
+## Download and install
+
+1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.2.3-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
+2. In Terminal, verify the archive. Continue when the filename is followed by `OK`.
+
+   ```sh
+   cd ~/Downloads
+   shasum -a 256 -c SHA256SUMS
+   ```
+
+3. Double-click the ZIP and drag **Yuanmingyuan.app** into **Applications**. Quit any previous copy before replacing it.
+4. Open the app. The release uses an ad hoc signature without Apple notarization. If Gatekeeper blocks the first launch on macOS 15 or 26, dismiss the unidentified-developer warning, open **System Settings → Privacy & Security**, scroll to **Security** and click **Open Anyway** next to Yuanmingyuan. Authenticate and confirm **Open**. Use this exception only for a verified download you trust. [Apple’s instructions](https://support.apple.com/en-us/102445)
+5. Look for the red 圓朙園 seal in the menu bar. **Launch at login** is optional. It becomes available in `/Applications` or `~/Applications`. If macOS asks for approval, click the menu item again to open Login Items.
+
+## Menu and motion
+
+- **Scene** applies to every display. Matched puts the lake on landscape screens and the study on portrait screens. Choose Fuhai · Pengdao Yaotai, Imperial Study or an added scene to use it everywhere. Alternate swaps the lake and study immediately and every hour thereafter. The app adapts when displays change.
+- **Time** follows sunrise and sunset at the selected place or stays on Morning, Noon, Evening or Night.
+- **Season** follows the Mac’s local date or stays on Spring, Summer, Autumn or Winter. Spring starts in March, summer in June, autumn in September and winter in December.
+- **Weather** starts on Clear. Try Mist, Light rain or Heavy rain, with snow replacing rain in winter. Rain rings follow the visible lake surface. Through the study window, the room and lattice occlude the weather.
+- **Location** starts on Automatic and follows the Mac’s time zone. For more accurate sunlight, type a city and press Return to check the place name, or choose **Use this Mac’s location** for a one-time lookup. Click **Save** to keep the selection. If the city has a namesake, include the region or country.
+- **Language 語言** follows the system by default. Select English, 简体中文 or 繁體中文 to change the interface immediately. The app remembers your choice.
+- **Scene name 題字** toggles the vertical inscription. The calligraphy always uses Traditional Chinese.
+- **Music** starts off. The volume slider controls a looping YuE2 track with Chinese vocals and a six-second crossfade. A synthesized guqin plays if the track cannot load.
+- **Birds · fly past now** sends cranes in front of the islands by day or geese across the moon at night.
+- **Pause** suspends motion and music. Motion also pauses on covered or sleeping screens. **Quit** reveals the usual desktop wallpaper.
+- **About Yuanmingyuan → Credits & licences** shows the attribution and licence documents offline.
+
+## Privacy
+
+On a fresh install, the app works offline. **Automatic location** looks up a reference city in the Mac’s local time-zone tables. If the city is missing, the app estimates sunlight from the GMT offset. This needs no permission or network connection. Sunrise and sunset are calculated on the Mac.
+
+**City search** sends the entered place name to Apple’s geocoding service on Return or Save. When upgrading from 0.2.0, the app also looks up a saved city that still has the old Beijing defaults. If that lookup fails, it uses the time zone for sunlight and retries the saved city on the next launch.
+
+**Use this Mac’s location** asks macOS for permission only when clicked. The app requests a single fix. The original reading stays on the device. To find the city name, the app rounds the location to roughly a kilometre and uses Apple’s reverse geocoding service. Saving keeps the approximate location on the Mac.
+
+**Weather → Automatic** is a separate opt-in that persists across launches. At most once every 30 minutes, the app contacts `wttr.in` over HTTPS. The service receives a city name, the public IP address and standard request headers. For ambiguous or region-qualified city searches and the GMT-offset fallback, the request uses rounded reference coordinates. For a Mac location lookup, weather uses the city name. Failed requests fall back to Clear. Choosing manual weather cancels a pending request and disables future requests.
+
+## Uninstall
+
+1. Turn off **Launch at login** and choose **Quit**. Remove any remaining Yuanmingyuan entry from **System Settings → General → Login Items**.
+2. Move **Yuanmingyuan.app** to the Trash. To remove custom packs, first save any you want to keep, then remove `~/Library/Application Support/Yuanmingyuan`.
+3. To clear saved preferences, run `defaults delete com.tianjinai.yuanmingyuan` in Terminal.
+
+## Credits and licences
+
+App and original scenes © 2026 TianjinAI. Free for personal use. You may not redistribute, sell, or extract and reuse the app, its scenes or images. [Licence](LICENSE)
+
+The study features 清高宗御臨趙孟頫詩帖　軸 from 國立故宮博物院 Open Data. The image was cropped, digitally mounted and rendered under simulated lighting. [Museum record](https://digitalarchive.npm.gov.tw/Collection/Detail/2766?dep=P) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Music: AI-generated with YuE2-3B by m-a-p (https://huggingface.co/m-a-p/YuE2-3B), via ahmadw's MLX conversion (https://huggingface.co/ddalcu/YuE2-3B-MLX-Serve-8bit). The model weights are CC BY-NC 4.0; the model cards do not state terms for generated audio, so this track is offered under CC BY-NC 4.0, for non-commercial use only. The lyrics were invented by the model.
+
+The 圓朙園 seal adapts public-domain outlines from Wikimedia Commons. Inscriptions use Kaiti or another locally available Mac font. See [NOTICE.md](NOTICE.md) for full credits and individual terms.
+
+## Feedback
+
+Share feedback or report a problem in **GitHub Issues** in this repository. For display issues, please include your macOS version, screen resolution and selected scene.
