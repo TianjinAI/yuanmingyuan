@@ -22,7 +22,7 @@ The island buildings draw on the Qianlong-era *Forty Views of the Old Summer Pal
 
 ## Download and install
 
-1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.2.3-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
+1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.2.7-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
 2. In Terminal, verify the archive. Continue when the filename is followed by `OK`.
 
    ```sh
@@ -42,6 +42,7 @@ The island buildings draw on the Qianlong-era *Forty Views of the Old Summer Pal
 - **Weather** starts on Clear. Try Mist, Light rain or Heavy rain, with snow replacing rain in winter. Rain rings follow the visible lake surface. Through the study window, the room and lattice occlude the weather.
 - **Location** starts on Automatic and follows the Mac’s time zone. For more accurate sunlight, type a city and press Return to check the place name, or choose **Use this Mac’s location** for a one-time lookup. Click **Save** to keep the selection. If the city has a namesake, include the region or country.
 - **Language 語言** follows the system by default. Select English, 简体中文 or 繁體中文 to change the interface immediately. The app remembers your choice.
+- **Motion** starts on Full. Gentle limits motion to 10 fps, halves the density of falling rain, snow and water ripples and turns off glints. Battery power or Low Power Mode automatically switches Full to Gentle. Still keeps only fades when the time, season or weather changes. The checkmark shows the active mode.
 - **Scene name 題字** toggles the vertical inscription. The calligraphy always uses Traditional Chinese.
 - **Music** starts off. The volume slider controls a looping YuE2 track with Chinese vocals and a six-second crossfade. A synthesized guqin plays if the track cannot load.
 - **Birds · fly past now** sends cranes in front of the islands by day or geese across the moon at night.
