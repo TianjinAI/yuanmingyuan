@@ -4,25 +4,41 @@ English · [简体中文](README.zh-CN.md)
 
 A macOS live wallpaper that follows the light, seasons and weather across Fuhai Lake and an imagined imperial study in Beijing’s Old Summer Palace.
 
-![Spring on Fuhai Lake, with the three islands of Pengdao Yaotai and the Western Hills](docs/screenshots/fuhai-spring.jpg)
+![Spring evening on Fuhai Lake: the island halls of Pengdao Yaotai light up against the Western Hills](docs/screenshots/lake-spring-evening.jpg)
 
 **Apple silicon · macOS 14 or later · about 160 MB installed**
 
 The island buildings draw on the Qianlong-era *Forty Views of the Old Summer Palace*. Take a seat by the window of the Imperial Study, inspired by Qing court interiors, and watch the same lake through the lattice.
 
-**Free for personal use.** See the [licence](LICENSE). A future update will add Apricot Blossom Spring Villa (杏花春館).
+Two scenes ship in this release: **蓬島瑤臺 · Fuhai · Pengdao Yaotai** (the lake) and **御書房 · Imperial Study**. More scenes are coming.
 
-| Summer rain | Autumn dusk |
+**Free for personal use.** See the [licence](LICENSE).
+
+## The two scenes
+
+### 蓬島瑤臺 · Fuhai · Pengdao Yaotai
+
+| Summer morning | Autumn evening |
 | --- | --- |
-| ![Ripples around the lotus beds](docs/screenshots/summer-rain.jpg) | ![Evening light on the islands](docs/screenshots/autumn-dusk.jpg) |
-| **Winter moon** | **Spring in the study** |
-| ![Moonlight over snow-covered roofs](docs/screenshots/winter-moon.jpg) | ![The study with its window seat and calligraphy](docs/screenshots/study-spring.jpg) |
+| ![Morning light on the lotus beds and the lake](docs/screenshots/lake-summer-morning.jpg) | ![Autumn foliage and lantern reflections at dusk](docs/screenshots/lake-autumn-evening.jpg) |
 
-![Snow falling beyond the study window](docs/screenshots/study-snow.jpg)
+![Snow on the roofs and island rocks, with ice across the lake](docs/screenshots/lake-winter-snow.jpg)
+
+### 御書房 · Imperial Study
+
+![Spring sunlight on the calligraphy scroll to the left of the study window](docs/screenshots/study-spring-noon.jpg)
+
+清高宗御臨趙孟頫詩帖　軸。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw
+
+![The winter moon through the lattice and a candle on the desk](docs/screenshots/study-winter-night.jpg)
+
+清高宗御臨趙孟頫詩帖　軸。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw
+
+Each scene runs through morning, noon, evening and night in every season, with clear, misty and rainy weather, and snow in winter. The vertical inscription (圓明園・ followed by the scene name, with the 圓朙園 seal) is on by default in the screenshots and can be turned off in the menu.
 
 ## Download and install
 
-1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.2.7-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
+1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.2.9-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
 2. In Terminal, verify the archive. Continue when the filename is followed by `OK`.
 
    ```sh
@@ -36,14 +52,14 @@ The island buildings draw on the Qianlong-era *Forty Views of the Old Summer Pal
 
 ## Menu and motion
 
-- **Scene** applies to every display. Matched puts the lake on landscape screens and the study on portrait screens. Choose Fuhai · Pengdao Yaotai, Imperial Study or an added scene to use it everywhere. Alternate swaps the lake and study immediately and every hour thereafter. The app adapts when displays change.
+- **Scene** applies to every display. Matched puts the lake on landscape screens and the study on portrait screens. Choose Fuhai · Pengdao Yaotai or Imperial Study to use it everywhere. Alternate swaps the lake and study immediately and every hour thereafter. The app adapts when displays change.
 - **Time** follows sunrise and sunset at the selected place or stays on Morning, Noon, Evening or Night.
 - **Season** follows the Mac’s local date or stays on Spring, Summer, Autumn or Winter. Spring starts in March, summer in June, autumn in September and winter in December.
 - **Weather** starts on Clear. Try Mist, Light rain or Heavy rain, with snow replacing rain in winter. Rain rings follow the visible lake surface. Through the study window, the room and lattice occlude the weather.
 - **Location** starts on Automatic and follows the Mac’s time zone. For more accurate sunlight, type a city and press Return to check the place name, or choose **Use this Mac’s location** for a one-time lookup. Click **Save** to keep the selection. If the city has a namesake, include the region or country.
 - **Language 語言** follows the system by default. Select English, 简体中文 or 繁體中文 to change the interface immediately. The app remembers your choice.
 - **Motion** starts on Full. Gentle limits motion to 10 fps, halves the density of falling rain, snow and water ripples and turns off glints. Battery power or Low Power Mode automatically switches Full to Gentle. Still keeps only fades when the time, season or weather changes. The checkmark shows the active mode.
-- **Scene name 題字** toggles the vertical inscription. The calligraphy always uses Traditional Chinese.
+- **Scene name 題字** toggles the vertical inscription: 圓明園・ followed by the scene name, with the 圓朙園 seal. The calligraphy always uses Traditional Chinese.
 - **Music** starts off. The volume slider controls a looping YuE2 track with Chinese vocals and a six-second crossfade. A synthesized guqin plays if the track cannot load.
 - **Birds · fly past now** sends cranes in front of the islands by day or geese across the moon at night.
 - **Pause** suspends motion and music. Motion also pauses on covered or sleeping screens. **Quit** reveals the usual desktop wallpaper.
@@ -73,7 +89,7 @@ The study features 清高宗御臨趙孟頫詩帖　軸 from 國立故宮博物�
 
 Music: AI-generated with YuE2-3B by m-a-p (https://huggingface.co/m-a-p/YuE2-3B), via ahmadw's MLX conversion (https://huggingface.co/ddalcu/YuE2-3B-MLX-Serve-8bit). The model weights are CC BY-NC 4.0; the model cards do not state terms for generated audio, so this track is offered under CC BY-NC 4.0, for non-commercial use only. The lyrics were invented by the model.
 
-The 圓朙園 seal adapts public-domain outlines from Wikimedia Commons. Inscriptions use Kaiti or another locally available Mac font. See [NOTICE.md](NOTICE.md) for full credits and individual terms.
+The 圓朙園 seal (app icon, menu bar and scene inscription) adapts public-domain outlines from Wikimedia Commons. Inscriptions use Kaiti or another locally available Mac font. See [NOTICE.md](NOTICE.md) for full credits and individual terms.
 
 ## Feedback
 

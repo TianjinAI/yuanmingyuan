@@ -40,7 +40,7 @@ Apple’s system Kaiti SC sets the desk album at render time. The app uses local
 
 ## Seal glyph outlines
 
-The app icon and menu bar seal use the white-cut (白文) small-seal design 圓朙園, with the 說文 form 朙 for 明. The generator adapts these public-domain outlines from Wikimedia Commons, adjusting proportions and stroke spacing, joining strokes to the rim and simplifying the small sizes. The 明 outline appears in the alternate D2 design.
+The app icon, menu bar seal and scene inscription seal use the white-cut (白文) small-seal design 圓朙園, with the 說文 form 朙 for 明. The generator adapts these public-domain outlines from Wikimedia Commons, adjusting proportions and stroke spacing, joining strokes to the rim and simplifying the small sizes. The 明 outline appears in the alternate D2 design.
 
 - 圓 · File:圓-seal.svg · https://commons.wikimedia.org/wiki/File:%E5%9C%93-seal.svg
 - 朙 · File:朙-seal.svg · https://commons.wikimedia.org/wiki/File:%E6%9C%99-seal.svg
