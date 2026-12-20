@@ -14,6 +14,18 @@ Two scenes ship in this release: **蓬島瑤臺 · Fuhai · Pengdao Yaotai** (th
 
 **Free for personal use.** See the [licence](LICENSE).
 
+## Made for three kinds of screens
+
+Each scene is rendered separately for three screen shapes, so the composition fits each one. No single image is stretched or cropped to fit them all.
+
+| Screen | Rendered at | 蓬島瑤臺 (lake) | 御書房 (study) |
+| --- | --- | :---: | :---: |
+| MacBook built-in display | 3456 × 2234 (about 16:10) | ✓ | ✓ |
+| Ultrawide monitor | 3440 × 1440 (21:9) | ✓ | ✓ |
+| Monitor turned vertical (portrait) | 1440 × 2560 (9:16) | — | ✓ |
+
+With several displays connected, each one gets the layout that fits it best. Other screens, such as a 16:9 monitor, use the nearest layout, scaled to fill. The lake is a horizontal view, so **Matched** shows the study on a vertical monitor.
+
 ## The two scenes
 
 ### 蓬島瑤臺 · Fuhai · Pengdao Yaotai
