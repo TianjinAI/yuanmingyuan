@@ -2,15 +2,15 @@ English · [简体中文](README.zh-CN.md)
 
 # Yuanmingyuan · 圓明園
 
-A macOS live wallpaper that follows the light, seasons and weather across Fuhai Lake and an imagined imperial study in Beijing’s Old Summer Palace.
+A macOS live wallpaper that follows the light, seasons and weather across a lake, an imagined imperial study and a hillside village in Beijing’s Old Summer Palace.
 
 ![Spring evening on Fuhai Lake: the island halls of Pengdao Yaotai light up against the Western Hills](docs/screenshots/lake-spring-evening.jpg)
 
-**Apple silicon · macOS 14 or later · about 160 MB installed**
+**Apple silicon · macOS 14 or later · about 370 MB installed**
 
 The island buildings draw on the Qianlong-era *Forty Views of the Old Summer Palace*. Take a seat by the window of the Imperial Study, inspired by Qing court interiors, and watch the same lake through the lattice.
 
-Two scenes ship in this release: **蓬島瑤臺 · Fuhai · Pengdao Yaotai** (the lake) and **御書房 · Imperial Study**. More scenes are coming.
+Three scenes ship in this release: **蓬島瑤臺 · Fuhai · Pengdao Yaotai** (the lake), **御書房 · Imperial Study** and, new in 0.3.0, **杏花春館 · Apricot Blossom Spring Villa** (the village). More scenes are coming.
 
 **Free for personal use.** See the [licence](LICENSE).
 
@@ -18,15 +18,15 @@ Two scenes ship in this release: **蓬島瑤臺 · Fuhai · Pengdao Yaotai** (th
 
 Each scene is rendered separately for three screen shapes, so the composition fits each one. No single image is stretched or cropped to fit them all.
 
-| Screen | Rendered at | 蓬島瑤臺 (lake) | 御書房 (study) |
-| --- | --- | :---: | :---: |
-| MacBook built-in display | 3456 × 2234 (about 16:10) | ✓ | ✓ |
-| Ultrawide monitor | 3440 × 1440 (21:9) | ✓ | ✓ |
-| Monitor turned vertical (portrait) | 1440 × 2560 (9:16) | — | ✓ |
+| Screen | Rendered at | 蓬島瑤臺 (lake) | 御書房 (study) | 杏花春館 (village) |
+| --- | --- | :---: | :---: | :---: |
+| MacBook built-in display | 3456 × 2234 (about 16:10) | ✓ | ✓ | ✓ |
+| Ultrawide monitor | 3440 × 1440 (21:9) | ✓ | ✓ | ✓ |
+| Monitor turned vertical (portrait) | 1440 × 2560 (9:16) | — | ✓ | ✓ |
 
 With several displays connected, each one gets the layout that fits it best. Other screens, such as a 16:9 monitor, use the nearest layout, scaled to fill. The lake is a horizontal view, so **Matched** shows the study on a vertical monitor.
 
-## The two scenes
+## The three scenes
 
 ### 蓬島瑤臺 · Fuhai · Pengdao Yaotai
 
@@ -46,11 +46,21 @@ With several displays connected, each one gets the layout that fits it best. Oth
 
 清高宗御臨趙孟頫詩帖　軸。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw
 
-Each scene runs through morning, noon, evening and night in every season, with clear, misty and rainy weather, and snow in winter. The vertical inscription (圓明園・ followed by the scene name, with the 圓朙園 seal) is on by default in the screenshots and can be turned off in the menu.
+### 杏花春館 · Apricot Blossom Spring Villa
+
+A farm village inside the imperial garden, rebuilt from its page in the 1744 *Forty Views*. Petals fall in spring, fireflies drift on summer nights, and geese cross in autumn.
+
+![The village in apricot blossom, with the path climbing to the gate on the hill](docs/screenshots/village-spring-noon.jpg)
+
+| Autumn noon | Spring night |
+| --- | --- |
+| ![The village and its hills in autumn colour](docs/screenshots/village-autumn-noon.jpg) | ![Lit windows across the village at night](docs/screenshots/village-spring-night.jpg) |
+
+Each scene runs through morning, noon, evening and night in every season, with clear, cloudy, misty and rainy weather, and snow in winter. The vertical inscription (圓明園・ followed by the scene name, with the 圓朙園 seal) is on by default in the screenshots and can be turned off in the menu.
 
 ## Download and install
 
-1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.2.9-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
+1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.3.0-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
 2. In Terminal, verify the archive. Continue when the filename is followed by `OK`.
 
    ```sh
@@ -64,16 +74,16 @@ Each scene runs through morning, noon, evening and night in every season, with c
 
 ## Menu and motion
 
-- **Scene** applies to every display. Matched puts the lake on landscape screens and the study on portrait screens. Choose Fuhai · Pengdao Yaotai or Imperial Study to use it everywhere. Alternate swaps the lake and study immediately and every hour thereafter. The app adapts when displays change.
+- **Scene** applies to every display. Matched puts the lake on landscape screens and the study on portrait screens. Choose a scene to use it everywhere. **Rotate** moves through the scenes you tick under **Scenes in rotation**, every 30 minutes, 1 hour or 3 hours. The app adapts when displays change.
 - **Time** follows sunrise and sunset at the selected place or stays on Morning, Noon, Evening or Night.
 - **Season** follows the Mac’s local date or stays on Spring, Summer, Autumn or Winter. Spring starts in March, summer in June, autumn in September and winter in December.
-- **Weather** starts on Clear. Try Mist, Light rain or Heavy rain, with snow replacing rain in winter. Rain rings follow the visible lake surface. Through the study window, the room and lattice occlude the weather.
+- **Weather** starts on Clear. Try Cloudy, Mist, Light rain or Heavy rain, with snow replacing rain in winter. Rain rings follow the visible lake surface. Through the study window, the room and lattice occlude the weather.
 - **Location** starts on Automatic and follows the Mac’s time zone. For more accurate sunlight, type a city and press Return to check the place name, or choose **Use this Mac’s location** for a one-time lookup. Click **Save** to keep the selection. If the city has a namesake, include the region or country.
 - **Language 語言** follows the system by default. Select English, 简体中文 or 繁體中文 to change the interface immediately. The app remembers your choice.
 - **Motion** starts on Full. Gentle limits motion to 10 fps, halves the density of falling rain, snow and water ripples and turns off glints. Battery power or Low Power Mode automatically switches Full to Gentle. Still keeps only fades when the time, season or weather changes. The checkmark shows the active mode.
 - **Scene name 題字** toggles the vertical inscription: 圓明園・ followed by the scene name, with the 圓朙園 seal. The calligraphy always uses Traditional Chinese.
 - **Music** starts off. The volume slider controls a looping YuE2 track with Chinese vocals and a six-second crossfade. A synthesized guqin plays if the track cannot load.
-- **Birds · fly past now** sends cranes in front of the islands by day or geese across the moon at night.
+- **Birds · fly past now** sends cranes in front of the islands by day or geese across the moon at night. In the village, it sends a V of geese in autumn.
 - **Pause** suspends motion and music. Motion also pauses on covered or sleeping screens. **Quit** reveals the usual desktop wallpaper.
 - **About Yuanmingyuan → Credits & licences** shows the attribution and licence documents offline.
 
