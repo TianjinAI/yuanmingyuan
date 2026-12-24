@@ -6,7 +6,7 @@
 
 ![福海春日黄昏，蓬岛瑶台的殿宇在西山前亮起灯火](docs/screenshots/lake-spring-evening.jpg)
 
-**Apple 芯片 · macOS 14 或更高版本 · 安装后约占 370 MB**
+**Apple 芯片 · macOS 14 或更高版本 · 安装后约占 160 MB**
 
 湖上三岛的建筑取材于乾隆年间的《圆明园四十景图》。御书房参考清宫陈设，窗外正是福海。换个角度，就能从窗边看见同一片湖上的雨雪。
 
@@ -60,7 +60,7 @@
 
 ## 下载与安装
 
-1. 在本仓库 GitHub 页面侧栏打开 **Releases**，将同一版本的 `Yuanmingyuan-0.3.0-arm64.zip` 和 `SHA256SUMS` 下载到“下载”文件夹。
+1. 在本仓库 GitHub 页面侧栏打开 **Releases**，将同一版本的 `Yuanmingyuan-0.3.1-arm64.zip` 和 `SHA256SUMS` 下载到“下载”文件夹。
 2. 打开“终端”，运行以下命令校验压缩包。确认文件名后显示 `OK` 再继续。
 
    ```sh

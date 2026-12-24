@@ -6,7 +6,7 @@ A macOS live wallpaper that follows the light, seasons and weather across a lake
 
 ![Spring evening on Fuhai Lake: the island halls of Pengdao Yaotai light up against the Western Hills](docs/screenshots/lake-spring-evening.jpg)
 
-**Apple silicon · macOS 14 or later · about 370 MB installed**
+**Apple silicon · macOS 14 or later · about 160 MB installed**
 
 The island buildings draw on the Qianlong-era *Forty Views of the Old Summer Palace*. Take a seat by the window of the Imperial Study, inspired by Qing court interiors, and watch the same lake through the lattice.
 
@@ -60,7 +60,7 @@ Each scene runs through morning, noon, evening and night in every season, with c
 
 ## Download and install
 
-1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.3.0-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
+1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.3.1-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
 2. In Terminal, verify the archive. Continue when the filename is followed by `OK`.
 
    ```sh
