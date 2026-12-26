@@ -60,7 +60,7 @@ Each scene runs through morning, noon, evening and night in every season, with c
 
 ## Download and install
 
-1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.3.1-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
+1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.3.2-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
 2. In Terminal, verify the archive. Continue when the filename is followed by `OK`.
 
    ```sh
@@ -82,7 +82,7 @@ Each scene runs through morning, noon, evening and night in every season, with c
 - **Language 語言** follows the system by default. Select English, 简体中文 or 繁體中文 to change the interface immediately. The app remembers your choice.
 - **Motion** starts on Full. Gentle limits motion to 10 fps, halves the density of falling rain, snow and water ripples and turns off glints. Battery power or Low Power Mode automatically switches Full to Gentle. Still keeps only fades when the time, season or weather changes. The checkmark shows the active mode.
 - **Scene name 題字** toggles the vertical inscription: 圓明園・ followed by the scene name, with the 圓朙園 seal. The calligraphy always uses Traditional Chinese.
-- **Music** starts off. The volume slider controls a looping YuE2 track with Chinese vocals and a six-second crossfade. A synthesized guqin plays if the track cannot load.
+- **Music** starts off. Drag the volume slider to turn it on, and use the speaker button to mute it. It plays a looping YuE2 track with Chinese vocals and a six-second crossfade. A synthesized guqin plays if the track cannot load.
 - **Birds · fly past now** sends cranes in front of the islands by day or geese across the moon at night. In the village, it sends a V of geese in autumn.
 - **Pause** suspends motion and music. Motion also pauses on covered or sleeping screens. **Quit** reveals the usual desktop wallpaper.
 - **About Yuanmingyuan → Credits & licences** shows the attribution and licence documents offline.
