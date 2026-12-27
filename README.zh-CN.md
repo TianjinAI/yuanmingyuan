@@ -60,7 +60,7 @@
 
 ## 下载与安装
 
-1. 在本仓库 GitHub 页面侧栏打开 **Releases**，将同一版本的 `Yuanmingyuan-0.3.3-arm64.zip` 和 `SHA256SUMS` 下载到“下载”文件夹。
+1. 在本仓库 GitHub 页面侧栏打开 **Releases**，将同一版本的 `Yuanmingyuan-0.3.5-arm64.zip` 和 `SHA256SUMS` 下载到“下载”文件夹。
 2. 打开“终端”，运行以下命令校验压缩包。确认文件名后显示 `OK` 再继续。
 
    ```sh
