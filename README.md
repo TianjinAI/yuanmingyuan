@@ -8,6 +8,8 @@ A macOS live wallpaper that follows the light, seasons and weather across a lake
 
 **Apple silicon · macOS 14 or later · about 160 MB installed**
 
+> We aren’t archaeologists, or experts in China’s historic buildings and gardens. These scenes draw on old paintings and records, and also on our own imagination. Please enjoy them as works of art, not as an exact replica of the original garden.
+
 The island buildings draw on the Qianlong-era *Forty Views of the Old Summer Palace*. Take a seat by the window of the Imperial Study, inspired by Qing court interiors, and watch the same lake through the lattice.
 
 Three scenes ship in this release: **蓬島瑤臺 · Fuhai · Pengdao Yaotai** (the lake), **御書房 · Imperial Study** and, new in 0.3.0, **杏花春館 · Apricot Blossom Spring Villa** (the village). More scenes are coming.
