@@ -6,7 +6,7 @@
 
 ![福海春日黄昏，蓬岛瑶台的殿宇在西山前亮起灯火](docs/screenshots/lake-spring-evening.jpg)
 
-**Apple 芯片 · macOS 14 或更高版本 · 安装后约占 160 MB**
+**Apple 芯片 · macOS 14 或更高版本 · 安装后约占 190 MB**
 
 > 我们不是考古学家，也不是古建筑或古典园林的专家。这些场景参考了原画和文献，也有我们自己的想象。请把它们当作艺术创作来欣赏，不要看作圆明园的严格复原。
 
@@ -44,7 +44,7 @@
 
 清高宗御臨趙孟頫詩帖　軸。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw
 
-![冬夜月光透过窗棂，案头点着蜡烛](docs/screenshots/study-winter-night.jpg)
+![冬夜月光透过窗棂，案头与柜上点着蜡烛](docs/screenshots/study-winter-night.jpg)
 
 清高宗御臨趙孟頫詩帖　軸。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw
 
@@ -58,11 +58,11 @@
 | --- | --- |
 | ![秋色中的村落与群山](docs/screenshots/village-autumn-noon.jpg) | ![夜里村中灯火](docs/screenshots/village-spring-night.jpg) |
 
-每处场景在四季中都有清晨、正午、黄昏和夜晚，并可切换晴、阴、雾、雨天气，冬季则有雪。截图中的竖排题字（「圓明園・」加场景名，并配「圓朙園」印章）默认开启，可在菜单中关闭。
+每处场景在四季中都有清晨、正午、黄昏和夜晚，并可切换晴、阴、雾、雨天气，冬季则有雪。入夜后，每盏灯笼、每支蜡烛各自摇曳，光晕与倒影也随之明暗。截图中的竖排题字（「圓明園・」加场景名，并配「圓朙園」印章）默认开启，可在菜单中关闭。
 
 ## 下载与安装
 
-1. 在本仓库 GitHub 页面侧栏打开 **Releases**，将同一版本的 `Yuanmingyuan-0.3.5-arm64.zip` 和 `SHA256SUMS` 下载到“下载”文件夹。
+1. 在本仓库 GitHub 页面侧栏打开 **Releases**，将同一版本的 `Yuanmingyuan-0.3.6-arm64.zip` 和 `SHA256SUMS` 下载到“下载”文件夹。
 2. 打开“终端”，运行以下命令校验压缩包。确认文件名后显示 `OK` 再继续。
 
    ```sh

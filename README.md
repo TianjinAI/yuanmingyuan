@@ -6,7 +6,7 @@ A macOS live wallpaper that follows the light, seasons and weather across a lake
 
 ![Spring evening on Fuhai Lake: the island halls of Pengdao Yaotai light up against the Western Hills](docs/screenshots/lake-spring-evening.jpg)
 
-**Apple silicon · macOS 14 or later · about 160 MB installed**
+**Apple silicon · macOS 14 or later · about 190 MB installed**
 
 > We aren’t archaeologists, or experts in China’s historic buildings and gardens. These scenes draw on old paintings and records, and also on our own imagination. Please enjoy them as works of art, not as an exact replica of the original garden.
 
@@ -44,7 +44,7 @@ With several displays connected, each one gets the layout that fits it best. Oth
 
 清高宗御臨趙孟頫詩帖　軸。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw
 
-![The winter moon through the lattice and a candle on the desk](docs/screenshots/study-winter-night.jpg)
+![The winter moon through the lattice, with candles on the desk and the chest](docs/screenshots/study-winter-night.jpg)
 
 清高宗御臨趙孟頫詩帖　軸。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw
 
@@ -58,11 +58,11 @@ A farm village inside the imperial garden, rebuilt from its page in the 1744 *Fo
 | --- | --- |
 | ![The village and its hills in autumn colour](docs/screenshots/village-autumn-noon.jpg) | ![Lit windows across the village at night](docs/screenshots/village-spring-night.jpg) |
 
-Each scene runs through morning, noon, evening and night in every season, with clear, cloudy, misty and rainy weather, and snow in winter. The vertical inscription (圓明園・ followed by the scene name, with the 圓朙園 seal) is on by default in the screenshots and can be turned off in the menu.
+Each scene runs through morning, noon, evening and night in every season, with clear, cloudy, misty and rainy weather, and snow in winter. After dusk every lantern and candle flickers by itself, together with its glow and its reflection. The vertical inscription (圓明園・ followed by the scene name, with the 圓朙園 seal) is on by default in the screenshots and can be turned off in the menu.
 
 ## Download and install
 
-1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.3.5-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
+1. Open **Releases** in this repository’s GitHub sidebar. Download `Yuanmingyuan-0.3.6-arm64.zip` and `SHA256SUMS` from the same release into Downloads.
 2. In Terminal, verify the archive. Continue when the filename is followed by `OK`.
 
    ```sh
